@@ -1,3 +1,14 @@
+## 6.7.1 - 2026-12-18
+* chore: update webhook event docstrings for enrollment.accepted deprecation
+* Clarify in documentation that the `enrollment.accepted` webhook event is
+* no longer sent, and update the example event name in `WebhookEvent` to
+* use `enrollment.elected` instead of `enrollment.accepted`.
+* Key changes:
+* `WebhookEvent.event_name` docstring example updated from `enrollment.accepted` to `enrollment.elected`
+* `WebhookEventsClient` and `AsyncWebhookEventsClient` `event_name` parameter docs now note `enrollment.accepted` is "no longer sent"
+* `RawWebhookEventsClient` and `AsyncRawWebhookEventsClient` `event_name` parameter docs updated consistently
+* 🌿 Generated with Fern
+
 ## 6.7.0 - 2026-11-25
 ### Added
 * **`MemberEnrollment.requires_qle_for_termination`** — new required `bool` field indicating whether terminating the enrollment requires a qualifying life event under its benefit product.

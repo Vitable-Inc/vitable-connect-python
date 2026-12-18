@@ -20,7 +20,7 @@ class WebhookEvent(UniversalBaseModel):
 
     event_name: str = pydantic.Field()
     """
-    The event type, formatted as `{resource}.{action}` (e.g., `enrollment.accepted`).
+    The event type, formatted as `{resource}.{action}` (e.g., `enrollment.elected`).
     """
 
     resource_type: str = pydantic.Field()

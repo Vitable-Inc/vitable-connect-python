@@ -4144,7 +4144,7 @@ client.webhook_events.list(
 
 **event_name:** `typing.Optional[EventName]` 
 
-* `enrollment.accepted` - Enrollment Accepted
+* `enrollment.accepted` - Enrollment Accepted (no longer sent)
 * `enrollment.terminated` - Enrollment Terminated
 * `enrollment.termination_rescheduled` - Enrollment Termination Rescheduled
 * `enrollment.elected` - Enrollment Elected
